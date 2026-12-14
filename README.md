@@ -1,4 +1,4 @@
-<h1 align="center"><font size "25">Hello World!!</font></h1>
+<h1 align="center">Olá, sou o Matheus Ryan 👋</h1>
 
 <br>
 
@@ -22,20 +22,19 @@
 </p>
 
 <p align="left">
-  Estudante de Desenvolvimento de Software e Engenharia de Software 
-
-  Membro da Diretoria de Projetos da
-  <a href="https://www.instagram.com/lamit.ucsal/" target="_blank">
-    LAMIT 
-  </a>  (Liga Acadêmica de Maratona, Inovação e Tecnologia)
-  
-  Apaixonado por IA e tudo que ela pode facilitar na nossa vida 
+  Estudante de <b>Engenharia de Software</b> na UCSAL e técnico em Desenvolvimento de Sistemas pelo SENAI CIMATEC (2024–2026).<br>
+  Construo com <b>IA aplicada</b>: automações, agentes e orquestração de agentes com Claude Code.<br>
+  Ligante da <a href="https://www.instagram.com/lamit.ucsal/" target="_blank">LAMIT</a> (Liga Acadêmica de Maratonas, Inovação e Tecnologia), Diretoria de Projetos.<br><br>
+  🔎 <b>Em busca de estágio em IA, automações ou engenharia de IA</b> · Salvador, híbrido ou remoto.<br><br>
+  ⚙️ <b>Agora:</b> hub de automação do @dev.ryans, em que um orquestrador Claude coordena agentes que planejam, produzem e publicam conteúdo, com aprovação humana antes de publicar.
 </p>
 
 ---
 ## 🛠️ Tecnologias
 
- [![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,supabase,css,html,js,ts,nodejs,angular,bootstrap,aws,bash,arduino,git,github,vercel,figma&theme=light)](https://skillicons.dev)
+ [![My Skills](https://skillicons.dev/icons?i=py,java,spring,js,ts,nodejs,react,nextjs,angular,postgres,mysql,supabase,html,css,bootstrap,aws,bash,git,github,vercel,figma,arduino&theme=light)](https://skillicons.dev)
+
+**IA e automação:** Claude Code · orquestração de agentes · engenharia de prompt · Playwright · Whisper · Obsidian como segundo cérebro
 
 ---
 ## 🏆 Certificações
@@ -66,17 +65,12 @@
 
 ### 🌍 AIneedHealth
 
-## 🏆PROJETO FINALISTA DA ETAPA REGIONAL do NASA SPACE APPS CHALLENGE.
+**🏆 Finalista da etapa regional do NASA Space Apps Challenge 2026 · líder da equipe**
 
-## Challenge: Create Health Monitoring Software for Astronauts on Space Missions
-
-### Objectives
-
-Your challenge is to create a visual tool that helps astronauts assess their own health during space missions and provides guidance on treatments and health improvements. You may consider gathering data from the user through any kind of input—keyboard text, mouse clicks, or camera images, for example. Any kind of data can be used, as long as it represents a health indicator, such as blood sugar levels in mg/dL or ultrasound images.
-
-You can use NASA’s Human Research Program resources, along with the publicly available resources from other space agencies, to understand how spaceflight hazards affect human health, and to decide which indicators are useful and how they can support a quick assessment. Which measurements can be performed in space? Why is an exam needed? How do spaceflight hazards affect these health indicators? When might a result warrant attention from the crew or from flight surgeons on the ground? What actions can be taken to prevent a critical health condition? These are questions worth considering as you develop your solution.
-
-User interface design plays an important role in presenting metrics and diagnosis clearly. You may consider taking advantage of animations and interactivity to present the information. For example, the software could display a human figure where each part of the body is clickable and displays information about its function and health status.
+Protótipo de autoavaliação de saúde e apoio à decisão para astronautas em missões longas:
+- compara cada leitura com o baseline do próprio astronauta e aplica limites absolutos de segurança;
+- correlaciona sinais em padrões e classifica em 4 níveis, explicando o que houve, por quê, a evidência e o que fazer;
+- visões de astronauta e de equipe médica, check-in diário, mapa corporal, fluxo de emergência e interface PT/EN.
 
 🔗 Repositório:
 https://github.com/MatheusRyans/Nasa-Space-Apps-2026
@@ -94,10 +88,10 @@ https://aineedhealth.vercel.app/
 
 ### 🧠 Synapse
 
-Projeto desenvolvido durante o Hackathon do SENAI CIMATEC.
-## 🏆PEMIADO COMO DESTAQUE NO QUESITO "INOVAÇÃO NO SETOR INDUSTRIAL".
+**🏆 Eleito a melhor solução industrial do Power Tech Hackathon 2026 – SENAI CIMATEC**
 
-Uma solução criada em equipe com foco na resolução de um problema real proposto durante a competição, envolvendo desenvolvimento de software, colaboração entre participantes e aplicação prática de conceitos de programação.
+Plataforma de saúde mental para empresas, criada em equipe para uma necessidade do SENAI SP: áreas do funcionário e do psicólogo, assistente Synapse AI e check-in de bem-estar.
+Stack: React, Vite, Tailwind CSS, Express e PostgreSQL.
 
 
 🔗 Repositório:
@@ -115,13 +109,9 @@ https://synapse-sooty-delta.vercel.app/
 ---
 
 ### 📋 Getrin
-Projeto acadêmico desenvolvido com o objetivo de atender necessidades reais de gestão e organização de informações, colocando em prática conceitos de desenvolvimento de software, trabalho em equipe e construção de soluções digitais.
+**TCC do técnico no SENAI CIMATEC.** Sistema web para pequenas e médias indústrias controlarem treinamentos obrigatórios por Norma Regulamentadora: dashboard de conformidade, alertas de vencimento e relatório para auditoria.
 
-**Destaques:**
-- Desenvolvimento colaborativo
-- Aplicação de conceitos de engenharia de software
-- Versionamento com Git e GitHub
-- Participação em todas as etapas do desenvolvimento
+**Minhas contribuições:** recurso de IA, filtro de vencimentos em 30/60/90 dias, exportação em PDF e Excel, materiais e progresso dos treinamentos, certificados automáticos, responsividade e portal do colaborador.
 
 🔗 Repositório: 
 https://github.com/diegojbcunha/getrin
@@ -129,6 +119,13 @@ https://github.com/diegojbcunha/getrin
 👨🏽‍💻 Projeto Funcionando:
 https://getrin.vercel.app/html/login.html
 
+---
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--ryan--santos-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/matheus-ryan-santos)
+[![Portfólio](https://img.shields.io/badge/Portfólio-devmatheusyan.vercel.app-111111?style=for-the-badge&logo=vercel)](https://devmatheusyan.vercel.app)
+[![E-mail](https://img.shields.io/badge/E--mail-matheusryanprof%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusryanprof@gmail.com)
 
 ---
 
