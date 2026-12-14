@@ -23,9 +23,8 @@
 
 <p align="left">
   Estudante de <b>Engenharia de Software</b> na UCSAL e técnico em Desenvolvimento de Sistemas pelo SENAI CIMATEC (2024–2026).<br>
-  Construo com <b>IA aplicada</b>: automações, agentes e orquestração de agentes com Claude Code.<br>
+  Construo com <b>IA aplicada</b>: automações, agentes e orquestração de agentes.<br>
   Ligante da <a href="https://www.instagram.com/lamit.ucsal/" target="_blank">LAMIT</a> (Liga Acadêmica de Maratonas, Inovação e Tecnologia), Diretoria de Projetos.<br><br>
-  🔎 <b>Em busca de estágio em IA, automações ou engenharia de IA</b> · Salvador, híbrido ou remoto.<br><br>
   ⚙️ <b>Agora:</b> hub de automação do @dev.ryans, em que um orquestrador Claude coordena agentes que planejam, produzem e publicam conteúdo, com aprovação humana antes de publicar.
 </p>
 
@@ -33,8 +32,6 @@
 ## 🛠️ Tecnologias
 
  [![My Skills](https://skillicons.dev/icons?i=py,java,spring,js,ts,nodejs,react,nextjs,angular,postgres,mysql,supabase,html,css,bootstrap,aws,bash,git,github,vercel,figma,arduino&theme=light)](https://skillicons.dev)
-
-**IA e automação:** Claude Code · orquestração de agentes · engenharia de prompt · Playwright · Whisper · Obsidian como segundo cérebro
 
 ---
 ## 🏆 Certificações
