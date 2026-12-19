@@ -37,6 +37,11 @@
 ## 🏆 Certificações
 
 <p align="left">
+  
+  <a href="https://oaiacademy.credential.net/48fd4c91-c5f9-4ced-84cc-b60c29747155#acc.RIf8jiHU
+    <img src="https://github.com/user-attachments/assets/f7247bb7-652a-4c9e-ab34-04f608f5d950" width="120" alt="OpenAI AI foundations"/>
+">
+</a>
 
 <a href="https://www.credly.com/badges/652ca51e-4908-4cd7-b660-a231fdb34327/public_url">
   <img src="https://images.credly.com/size/160x160/images/8a28a66c-151d-4f2d-b021-ca7d3e146437/blob" width="120" alt="AWS Data Engineering"/>
